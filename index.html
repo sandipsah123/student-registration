@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STUDENT SELECTION</title>
+    <link rel="stylesheet" href="level2.css">
+    <!-- Add icon library -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Registation Form</h2>
+        <div class="form-container">
+            <form action="" name="Registation-Form">
+
+                <div class="input-name">
+                    <i class="fa fa-user sandip"></i>
+                    <input type="text" name="firstName" placeholder="First Name" class="name">
+                    <span>
+                          <i class="fa fa-user sandip"></i>
+                          <input type="text" name="lastName" placeholder="Last Name" class="name">
+
+                    </span>
+
+                </div>
+
+                <div class="input-name">
+                      <i class="fa fa-envelope email"></i>
+                      <input type="email" name="email" placeholder="Email" class="email-name">
+                </div>
+
+                <div class="input-name">
+                     <i class="fa fa-lock lock"></i>
+                     <input type="password" name="password" placeholder="Password" class="email-name">
+                </div>
+
+                <div class="input-name">
+                     <i class="fa fa-lock lock"></i>
+                     <input type="password" name="conformPassword" placeholder="Conform Password" class="email-name">
+                </div>
+
+                <div class="input-name">
+                    <input type="radio" value="Male"  name="gender">
+                    <label>Male</label>
+                    <input type="radio" value="Female"  name="gender">
+                    <label>Female</label>
+                </div>
+
+                <div class="input-name">
+                    <select class="course-select" name="course">
+                        <option value="">select course</option>
+                        <option value="css">css</option>
+                        <option value="c++">c++</option>
+                        <option value="c">c</option>
+                        <option value="HTML">HTML</option>
+                    </select>
+                    <div class="arrow"></div>
+                </div>
+
+                <div class="input-name">
+                    <input type="checkbox" name="terms" value="Accepted" class="check-box">
+                    <label>I Accept The Term and Condition</label>
+                </div>
+
+                <div class="input-name">
+                    <input type="submit" class="button-box" value="Register">
+                 
+                </div>
+
+
+
+                
+
+                
+            </form>
+        </div>
+    </div>
+<script>
+const scriptURL = 'https://script.google.com/macros/s/AKfycbyeqvccmSrcxFSxrmuES9eJpP6mIh0VXs9Z51BTdN88Ft_3RXavpApHpm7JgknfvNYi/exec'
+
+const form = document.forms['Registation-Form']
+
+form.addEventListener('submit', e => {
+  
+  e.preventDefault()
+  
+  fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+  .then(response => alert("Your form has been successfully submitted. We truly appreciate your interest and will be in touch with you shortly." ))
+  .then(() => { window.location.reload(); })
+  .catch(error => alert('Error! ' + error.message))
+})
+
+</script>
+    
+</body>
+</html>
+

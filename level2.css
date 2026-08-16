@@ -1,0 +1,73 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-size: 14px;
+    background: lightgray;
+}
+.container{
+    background-color: white;
+    width: 500px;
+    padding: 25px;
+    margin: 50px auto 0;
+    border-top: 5px solid blue;
+    box-shadow: 0 0 7px 5px black;
+
+    
+}
+.container h2{
+    line-height: 24px;
+    font-size: 24px;
+    padding: 30px;
+    text-align: center;
+}
+.input-name{
+    width:90%;
+    position:relative;
+    margin: 20px auto;
+
+}
+.sandip{
+    padding: 8px 11px;
+}
+.name{
+    width: 45%;
+    padding:8px 0 8px 40px;
+}
+.input-name span{
+    margin-left: 35px;
+}
+.email-name{
+    width:100% ;
+    padding: 8px 0 8px 40px;
+}
+.input-name i{
+    position:absolute;
+    font-size: 18px;
+    color: blue;
+    border-right:1px solid black;
+}
+.email{
+    padding:8px 11px;
+}
+.lock{
+    padding:8px 11px;
+}
+label{
+    margin-right:35px;
+}
+.course{
+    width:100%;
+    padding: 8px 11px;
+}
+.button-box{
+    width:100%;
+    padding:8px 12px;
+    color:white;
+    background-color:blue;
+    border-color: white;
+    box-shadow:0 0  4px 2px  blue;
+}
